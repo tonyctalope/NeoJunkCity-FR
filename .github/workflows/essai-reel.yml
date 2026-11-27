@@ -1,0 +1,36 @@
+name: essai-reel
+# Essai du zip publié sur de vraies machines Windows, avec un faux jeu de taille réelle (voir dev/essai_taille_reelle.py)
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release à essayer (ex. v1.0), vide = la dernière"
+        required: false
+  release:
+    types: [published]
+jobs:
+  windows:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2022, windows-2025]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Version de Windows et de PowerShell
+        shell: powershell
+        run: |
+          (Get-CimInstance Win32_OperatingSystem).Caption
+          [Environment]::OSVersion.Version.ToString()
+          $PSVersionTable.PSVersion.ToString()
+      - name: Téléchargement du zip publié
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version || github.event.release.tag_name }}
+        run: gh release download $VERSION --repo "$GITHUB_REPOSITORY" --pattern '*.zip' --dir "$RUNNER_TEMP/zip"
+      - name: Installation, désinstallation, réinstallation
+        shell: bash
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python dev/essai_taille_reelle.py "$(ls "$RUNNER_TEMP"/zip/*.zip | head -1)" "$RUNNER_TEMP/essai"
