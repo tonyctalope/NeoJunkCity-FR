@@ -208,3 +208,9 @@
 {"cls": "WordBulletController", "path": "._transformedText", "n": 20, "h": "8d3105a5", "fr": "Protégeons-nous !!"}
 {"cls": "WordBulletController", "path": "._transformedText", "n": 14, "h": "01e1c4cd", "fr": "Unissons-nous !"}
 {"cls": "WordBulletController", "path": "._transformedText", "n": 9, "h": "463940c9", "fr": "Sauvez-la !"}
+{"cls": "ActionSpeech", "path": ".messageText", "n": 45, "h": "d4016f58", "fr": "Purée ! T'as vraiment rapporté mon anneau."}
+{"cls": "ActionNarratorMessage", "path": ".MessageText", "n": 144, "h": "01211023", "fr": "Un petit anneau doré. Une inscription est gravée à l'intérieur : si vous trouvez cet anneau, merci de le rapporter à mon fils aîné bien-aimé, Edward Varanidae."}
+{"cls": "InventoryManager", "path": ".objectives[].title", "n": 15, "h": "bc7ea5ba", "fr": "Affronter Mère"}
+{"cls": "InventoryManager", "path": ".objectives[].description", "n": 78, "h": "d0c0ca13", "fr": "Il est temps de retourner au QG Buster et de demander des comptes à votre mère sur ses actes."}
+{"cls": "InventoryManager", "path": ".objectives[].title", "n": 24, "h": "1f193d2c", "fr": "Rapporter l'anneau d'éternité"}
+{"cls": "InventoryManager", "path": ".objectives[].description", "n": 157, "h": "1368381e", "fr": "Vous avez retiré les bonbons drip de la circulation. Prenez maintenant l'anneau d'éternité tombé sur le chantier et retournez au Kraken Coffee pour le rendre à Edward."}

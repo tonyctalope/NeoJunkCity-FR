@@ -3,7 +3,7 @@
 Traduction française complète de **Neo Junk City** (Steam), faite par un fan. Le jeu n'a pas de version française officielle.
 
 - Environ 13 450 lignes traduites : dialogues, choix, objets, objectifs, menus, e-mails, fiches d'ennemis.
-- Pour la version Steam du jeu du **19 novembre 2026** (build 26769435). Le patch est lié à une version précise du jeu : voir [Après une mise à jour du jeu](#après-une-mise-à-jour-du-jeu).
+- Pour la version Steam du jeu du **17 décembre 2026** (build 27463712). Le patch est lié à une version précise du jeu : voir [Après une mise à jour du jeu](#après-une-mise-à-jour-du-jeu).
 - Le patch ne contient **aucun fichier du jeu** : seulement les différences à appliquer aux fichiers que vous avez déjà, et un script qui les applique. Il faut posséder le jeu.
 - Tout est ouvert : le texte de la traduction et les outils qui fabriquent le patch sont dans ce dépôt, pour que chacun puisse corriger une ligne ou reconstruire le patch.
 
